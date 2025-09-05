@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" /> <!-- Codifidicacion -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Responsive -->
 
-    <title>Mi pagina web</title>
+    <title>Mi pagina web</title> <!-- Titulo pestaña -->
 
     <meta name="description" content="Valor de la description" />
 
     <!-- OPEN GRAPH -->
-    <meta property="og:title" content="Portafolio de un tecnologo de sisemas" />
+    <meta property="og:title" content="Portafolio de un tecnologo de sisemas" /> 
     <meta
       property="og:description"
       content="Portafolio de Gabriel Perez con mas de 5 anos de experiencia"
     />
 
-    <meta property="og:image" content="imagenes/photo.jpg" />
+    <meta property="og:image" content="./images/manzana.jpg" />
     <meta property="og:image:alt" content="Fotografia de Gabriel " />
 
     <!-- SEO -->
@@ -26,7 +26,7 @@
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#09f" />
 
-    <link rel="icon" type="image/jpg" href="images/photo.jpg" />
+    <link rel="icon" type="image/jpg" href="./images/manzana.jpg" /> 
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -39,15 +39,28 @@
       }
     </style> -->
 
+    <style>
+      * {
+        border: 1px solid red;
+      }
+    </style>
+
     <script>
       console.log('Hola mundo');
     </script>
   </head>
   <body>
-    <h1>Mi Portafolio</h1>
-    <p id="description">Tecnólogo con +5 años de experiencia como <strong>desarrollador full stack</strong> y docente de hora catedra.</p>
+    <!-- <h1>holas 1</h1>
+    <h2>Titulo 2</h2>
+    <h3>Titulo 3</h3>
+    <h4>Titulo 4</h4>
+    <h5>Titulo 5</h5>
+    <h6>holas 6</h6> -->
+    <h1 style="color: red">Mi Portafolio</h1>
+    <p id="description">Tecnólogo con +5 años de experiencia como <em>desarrollador full stack</em> y docente de hora catedra.</p>
     <p>
       fsdfdsf
+      <p>Hola soy un parrafo</p>
       <span>Hola soy un span</span>
       <span>Hola soy un span</span>
       <span>Hola soy un span</span>
@@ -59,9 +72,8 @@
       controls
       muted
       loop
-      autoplay
       ></video> -->
-      <!-- poster="images/photo.jpg" -->
+      <!-- poster="images/manzana.jpg" --> <!-- Imagen de carga miniatura del video -->
 
       <!-- <audio 
         src="https://filesamples.com/samples/video/mp4/sample_960x400_ocean_with_audio.mp4"
@@ -72,7 +84,7 @@
 
     <h2 id="experience" >Experiencia</h2>
     
-    <ol type="I">
+    <ol type="square">
       <li id="uno" class="list-item" >Uniajc - 2024</li>
       <li id="2" class="list-item" >Globant - 2022</li>
       <li id="3" class="list-item" >SENA - 2021</li>
@@ -80,7 +92,7 @@
     
     <img 
       id="imagen1"
-      src="images/photo.jpg" 
+      src="images/manzana.jpg" 
       title="Photo-image"
       width="200"
       height="200"
